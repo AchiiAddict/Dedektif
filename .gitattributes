@@ -2,3 +2,4 @@
 *.assets filter=lfs diff=lfs merge=lfs -text
 *.asset filter=lfs diff=lfs merge=lfs -text
 *.png filter=lfs diff=lfs merge=lfs -text
+DedektifOyun/DedektifOyunu_Data/* filter=lfs diff=lfs merge=lfs -text
